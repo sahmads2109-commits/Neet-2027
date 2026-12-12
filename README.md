@@ -1,14 +1,17 @@
-# NEET 2027 ASCEND 5.0 — Personal Study OS
+# NEET 2027 ASCEND 5.0 — AI Study OS
 
-একটি সম্পূর্ণ অফলাইন-রেডি ও গিটহাব পেজেস-ভিত্তিক **NEET 2027 Study OS** ওয়েব অ্যাপ।
+A single-file, mobile-friendly Study OS built specifically for **NEET UG 2027** and **ASCEND 5.0 Classroom Test Series**.
 
-## মূল ফিচারসমূহ
-- **হোম (All Features & Live Graphs):** সূচিপত্র (৮২ চ্যাপ্টার ও ৫৬৬ টপিক), অফলাইন টেস্ট অ্যানালাইসিস (`Test 1: 349/720`, `Test 2: 132/720`), স্পেসড রিভিশন (`৭/১৪/৩০ দিন`), রিওয়ার্ড-পানিশমেন্ট, AI এজেন্ট এবং দৈনিক/সাপ্তাহিক ও ৬০০+ টার্গেট গ্রাফ।
-- **ডেইলি টার্গেট:** Biology (১ম প্রায়োরিটি), Chemistry (২য় প্রায়োরিটি) ও Physics (Smart PYQ Mode)-এর ধারাবাহিক চ্যাপ্টার ও ১, ২, ৩ নম্বর টপিক, সাথে **১. থিওরি → ২. প্র্যাকটিস → ৩. অ্যানালাইসিস**।
-- **নিটের অ্যাচিভমেন্ট (৬০০+):** ১২ ডিসেম্বর ২০২৬ থেকে ২৮ ফেব্রুয়ারি সিলেবাস শেষ ও ৪ মে ২০২৭ NEET পরীক্ষার রোডম্যাপ, ১৮০ মিনিটের OMR টাইম-স্প্লিট ও `+4 / -1` নেগেটিভ মার্কিং ক্যালকুলেটর।
-- **Exam Lock (৪ মে ২০২৭ পর্যন্ত):** পরীক্ষার আগে ডেটা রিস্টোর/রিসেট লকড।
+## Key Features
+- **4-Tab Navigation**:
+  1. **হোম (Home)**: Master Syllabus Index, Offline Test & 600+ Score Gap Tracker, Live Study & Prediction Charts, and quick feature hub.
+  2. **ডেইলি টার্গেট (Daily Target)**: Strictly driven by upcoming **ASCEND 5.0** syllabus chapters. Supports **2-Subject Daily Combination** (`Biology + Chemistry`, `Biology + Physics`, `Physics + Chemistry`) with **Strict Chapter Lock** (no next chapter enters until the active chapter is 100% completed).
+  3. **নিটের অ্যাচিভমেন্ট (৬০০+)**: Live distance to 600+/720, remaining theory/question breakdown until **21 March 2027 (ASCEND 5.0 Final Major Test start)**, 4-stage roadmap, and 180-min OMR `+4 / -1` simulator.
+  4. **রিভিশন (Revision)**: Dedicated 7 → 14 → 30 day Spaced Repetition engine and Digital Mistake Notebook.
+- **High-Volume Alarm & Urgent Bengali Reminder**: Dual-oscillator siren with `DynamicsCompressorNode` and direct Bengali backlog alerts.
+- **Exam Lock**: JSON Restore and Full Reset remain locked until `2027-05-04`.
 
-## GitHub Pages-এ আপলোড করার নিয়ম
-1. এই ফোল্ডারের সব ফাইল (`index.html`, `manifest.json`, `.nojekyll`, `README.md`) আপনার নতুন GitHub Repository-তে আপলোড করুন।
-2. Repository-র **Settings → Pages → Branch: `main` (`/root`)** সিলেক্ট করে **Save** করুন।
-3. কয়েক সেকেন্ডের মধ্যেই আপনার পার্সোনাল লাইভ ওয়েব অ্যাপ লিংক তৈরি হয়ে যাবে—ফোনের ব্রাউজার থেকে **Add to Home Screen** করে অ্যাপের মতো ব্যবহার করতে পারবেন।
+## GitHub Pages Deployment
+1. Upload all files in this repository (`index.html`, `manifest.json`, `.nojekyll`, `icon.svg`, `icon-192.png`, `icon-512.png`, `README.md`) to your GitHub repository.
+2. Go to **Settings → Pages → Build and deployment → Source: Deploy from a branch** (`main` / `root`).
+3. Open your GitHub Pages URL and install as a PWA on mobile or desktop.
